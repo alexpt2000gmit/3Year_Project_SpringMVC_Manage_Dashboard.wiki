@@ -27,19 +27,20 @@ Carries Legacy - Spring is based on existing technologies such as Logging, JEE e
 Spring provides faster releases coping up with day to day modern technologies. IMHO it is much required because one thing that can be a nightmare is the 'releases' of each language frameworks.
 
 
-## For this project I will use various technologies, techniques and tools, such as
-Spring MVC
-Spring Data JPA
-Spring Boot
-Thymeleaf
-Bootstrap
-Design Responsive
-Maven
-MySQL
-Tomcat
-JPA e Hibernate
-Bean Validation
-JQuery
-AJAX
-Spring Tool Suite
-Spring Boot DevTools
+## For this project I will use various technologies, techniques and tools, such as:
+
+* Spring MVC
+* Spring Data JPA
+* Spring Boot
+* Thymeleaf
+* Bootstrap
+* Design Responsive
+* Maven
+* MySQL
+* Tomcat
+* JPA e Hibernate
+* Bean Validation
+* JQuery
+* AJAX
+* Spring Tool Suite
+* Spring Boot DevTools
