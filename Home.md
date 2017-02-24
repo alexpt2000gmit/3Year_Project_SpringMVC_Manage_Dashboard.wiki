@@ -1,19 +1,6 @@
 #  3rd Year Project
 
-![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/login.png)
 
-```
-<dependency>
-	<groupId>org.springframework.boot</groupId>
-	<artifactId>spring-boot-starter-security</artifactId>
-</dependency>
-
-<dependency>
-	<groupId>org.thymeleaf.extras</groupId>
-	<artifactId>thymeleaf-extras-springsecurity4</artifactId>	
-	<version>2.1.2.RELEASE</version>
-</dependency>
-```
 
 ### [User Guide](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki/User-Guide)
 
