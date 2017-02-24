@@ -2,21 +2,34 @@
 
 ## For this project I will use various technologies, techniques and tools, such as:
 
-* Spring MVC
-* Spring Data JPA
-* Spring Boot
-* Thymeleaf
-* Bootstrap
-* Design Responsive
-* Maven
-* MySQL
-* Tomcat
-* JPA e Hibernate
-* Bean Validation
-* JQuery
-* AJAX
+### IDE - Development environment 
 * Spring Tool Suite
+
+### Spring Environment
+* Spring MVC
+* Spring Boot
 * Spring Boot DevTools
+* Maven
+
+### Security
+* Spring Security
+
+# Backend
+* Java
+* JPA e Hibernate
+
+### Front end
+* HTML5 and CSS
+* Thymeleaf
+* Bootstrap (Design Responsive)
+* Jquery
+
+### Database Environment
+* MySQL
+
+### Servlet Container 
+* Tomcat
+
 
 ## Overview of Spring MVC Processing Sequence
 The processing flow of Spring MVC from receiving the request till the response is returned is shown in the following diagram.
