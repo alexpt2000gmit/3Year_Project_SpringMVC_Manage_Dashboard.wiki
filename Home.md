@@ -1,6 +1,8 @@
 #  3rd Year Project
 
-![screenshot](login.png)
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/login.png)
+
+https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/login.png
 
 ## Why do we need MVC frameworks?
 
