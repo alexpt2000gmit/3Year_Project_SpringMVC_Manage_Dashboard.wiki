@@ -17,3 +17,9 @@
 * AJAX
 * Spring Tool Suite
 * Spring Boot DevTools
+
+## Overview of Spring MVC Processing Sequence
+The processing flow of Spring MVC from receiving the request till the response is returned is shown in the following diagram.
+
+
+
