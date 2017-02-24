@@ -21,5 +21,8 @@
 ## Overview of Spring MVC Processing Sequence
 The processing flow of Spring MVC from receiving the request till the response is returned is shown in the following diagram.
 
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/RequestLifecycle.png)
+
+
 
 
