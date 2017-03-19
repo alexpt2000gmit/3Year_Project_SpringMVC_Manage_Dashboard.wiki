@@ -3,6 +3,10 @@
 # The Project
 ![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/initial.gif)
 
+## Application deployed on Amazon
+### http://54.210.4.37:8080/mymanager/
+![](https://a0.awsstatic.com/main/images/logos/aws_logo_179x109.gif)
+
 ## For this project I will use various technologies, techniques and tools, such as:
 
 ### IDE - Development environment 
