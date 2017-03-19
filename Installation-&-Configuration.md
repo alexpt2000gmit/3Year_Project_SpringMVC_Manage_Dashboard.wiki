@@ -22,7 +22,10 @@ go to %CATALINA_HOME%\conf\tomcat-users.xml and check that you have enabled a li
 ```
 2. In the Deploy section, WAR file to deploy subsection, click on Browse....
 
+3. Select the .war file (E.g.: mymanager.war) > click on Deploy.
+3. In the Applications section, you can see the name of your project (E.g.: mymanager).
 
+4. Now just Start the application
 ![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/TomcatManager.gif)
 
 
