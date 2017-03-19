@@ -15,4 +15,20 @@
 ### Add Customer
 ![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/addCustomers.gif)
 
+### Validations
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/validations.gif)
+
+
+# Editing or deleting records
+### Editing records
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/editInvoices.gif)
+
+### Deleting records
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/deleteInvoices.gif)
+
+
+# Accessibility
+![](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/blob/master/screenshot/search.gif)
+
+
 
