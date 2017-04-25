@@ -1,6 +1,6 @@
 #### [The Project](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki)   -   [User Guide](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki/User-Guide)   -   [Technology](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki/Technology)   -   [Installation & Configuration](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki/Installation-&-Configuration)   -   [References](https://github.com/alexpt2000gmit/3Year_Project_SpringMVC_Manage_Dashboard/wiki/References)
 
-#Java
+# Java
 https://java.com/
 
 ![](http://therealdanvega.com/wp-content/uploads/2016/01/java.png)
@@ -9,7 +9,7 @@ Java is a high-level programming language originally developed by Sun Microsyste
 
 This reference will take you through simple and practical approaches while learning Java Programming language.
 
-#SpringMVC
+# SpringMVC
 http://spring.io/
 
 ![](https://softuni.bg/files/images/spring-by-pivotal.png)
@@ -22,14 +22,14 @@ The View is responsible for rendering the model data and in general it generates
 
 The Controller is responsible for processing user requests and building appropriate model and passes it to the view for rendering.
 
-#Bootstrap
+# Bootstrap
 http://getbootstrap.com/
 
 ![](http://www.webgiant.co.nz/wp-content/themes/beanstalk01/images/services-bootstrap.gif)
 
 Bootstrap is a free and open-source front-end web framework for designing websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. Unlike many web frameworks, it concerns itself with front-end development only.
 
-#Mysql
+# Mysql
 https://www.mysql.com/
 
 ![](http://logosinside.com/uploads/posts/2016-08/medium/mysql-logo.png)
@@ -52,7 +52,7 @@ MySQL supports large databases, up to 50 million rows or more in a table. The de
 
 MySQL is customizable. The open-source GPL license allows programmers to modify the MySQL software to fit their own specific environments.
 
-#Thymeleaf
+# Thymeleaf
 http://www.thymeleaf.org/
 
 ![](https://s-media-cache-ak0.pinimg.com/originals/c4/de/5e/c4de5e51689a4fb8318fa969251d53f6.jpg)
@@ -61,14 +61,14 @@ Thymeleaf is a Java XML/XHTML/HTML5 template engine that can work both in web (S
 
 In web applications Thymeleaf aims to be a complete substitute for JSP, and implements the concept of Natural Templates: template files that can be directly opened in browsers and that still display correctly as web pages.
 
-#JavaScrip
+# JavaScrip
 https://www.javascript.com/
 
 ![](https://appendto.com/wp-content/uploads/2016/05/javascript-420x168.png)
 
 JavaScript is a lightweight, interpreted programming language. It is designed for creating network-centric applications. It is complimentary to and integrated with Java. JavaScript is very easy to implement because it is integrated with HTML. It is open and cross-platform.
 
-#HTML5
+# HTML5
 
 ![](https://www.w3.org/html/logo/downloads/HTML5_Logo_512.png)
 
